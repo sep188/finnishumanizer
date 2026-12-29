@@ -7,6 +7,7 @@ Rungot ovat pelkkiä lukuja teksteistä, jotka on tallennettu ennen vuotta 2023 
 import argparse
 import json
 import random
+import sys
 from pathlib import Path
 
 RUNGOT = Path(__file__).resolve().parents[1] / "references" / "rungot.json"
@@ -34,6 +35,7 @@ def kuvaa(runko):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("sanoja", type=int, help="uuden tekstin pituus")
     parser.add_argument("--siemen", type=int, help="sama luku antaa saman rungon")

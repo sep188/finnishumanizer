@@ -258,6 +258,7 @@ def tulosta(args):
 
 
 def main():
+    tarkista.utf8()
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("teksti", nargs="?")
     parser.add_argument("--vertaa", nargs=2, metavar=("ALKU", "LOPPU"))

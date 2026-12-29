@@ -228,7 +228,7 @@ class OmaProfiili(unittest.TestCase):
         self.kanta = self.koti / ".finnishumanizer" / "profiili.sqlite3"
 
     def aja(self, *args, skripti="profiili", teksti="", ok=True, ilman_kirjastoja=False):
-        cmd = [sys.executable, "-IB", "-X", "utf8", *(["-S"] if ilman_kirjastoja else [])]
+        cmd = [sys.executable, "-IB", *(["-S"] if ilman_kirjastoja else [])]
         r = subprocess.run([*cmd, str(ROOT / f"scripts/{skripti}.py"), *args], env=dict(os.environ, HOME=str(self.koti), USERPROFILE=str(self.koti)),
                            input=teksti, capture_output=True, encoding="utf-8", cwd=self.koti)
         self.assertEqual(r.returncode, 0 if ok else 2, r.stderr)

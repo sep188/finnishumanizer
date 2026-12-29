@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import os
 import re
 import subprocess
 import sys
@@ -14,13 +15,21 @@ def read(path):
 
 
 def run(*args):
-    return subprocess.run([sys.executable, "-I", "-X", "utf8", "scripts/tarkista.py", *args],
+    return subprocess.run([sys.executable, "-I", "scripts/tarkista.py", *args],
                           cwd=ROOT, capture_output=True, text=True, encoding="utf-8", check=True).stdout
 
 
 class Repo(unittest.TestCase):
     def test_selftest(self):
         self.assertIn("selftest ok", run("--selftest"))
+
+    def test_windows_code_page(self):
+        env = dict(os.environ, PYTHONIOENCODING="cp1252", PYTHONDONTWRITEBYTECODE="1")
+        for args in (["tarkista.py", "-"], ["analyysi.py", "-", "--ilman"], ["analyysi.py", "--ohje", "27"], ["runko.py", "170"], ["profiili.py", "yleinen"]):
+            r = subprocess.run([sys.executable, f"scripts/{args[0]}", *args[1:]], cwd=ROOT, env=env, input=read("examples/before.md"),
+                               capture_output=True, encoding="utf-8")
+            self.assertEqual(r.returncode, 0, (args, r.stderr))
+        self.assertIn("ä", run("examples/before.md"))
 
     def test_version_matches_everywhere(self):
         version = json.loads(read(".claude-plugin/plugin.json"))["version"]

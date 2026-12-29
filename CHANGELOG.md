@@ -2,6 +2,17 @@
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [7.1.0] - 2026-12-30
+
+### Added
+
+- Instructions for Codex, Windows and macOS.
+- The tests also run on Windows and macOS.
+
+### Fixed
+
+- The scripts print UTF-8 on Windows instead of stopping at characters such as `→`.
+
 ## [7.0.0] - 2026-12-29
 
 The skill now rewrites a text instead of editing its sentences.

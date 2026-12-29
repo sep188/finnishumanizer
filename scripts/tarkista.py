@@ -466,7 +466,14 @@ def lue(polku):
         return f.read()
 
 
+def utf8():
+    """Windowsin oletusmerkistö ei tunne kaikkia tulosteen merkkejä."""
+    for virta in (sys.stdin, sys.stdout, sys.stderr):
+        virta.reconfigure(encoding="utf-8")
+
+
 def main():
+    utf8()
     args = sys.argv[1:]
     if args == ["--selftest"]:
         selftest()

@@ -21,7 +21,7 @@ if __name__ == "__main__":
 
 from mittarit import mittaa
 from morfologia import jasennin
-from tarkista import lue
+from tarkista import lue, utf8
 from teksti import jasenna
 
 KANTA = Path.home() / ".finnishumanizer" / "profiili.sqlite3"
@@ -182,6 +182,7 @@ def yleiskuva():
 
 
 def main():
+    utf8()
     parser = argparse.ArgumentParser(description=__doc__)
     komennot = parser.add_subparsers(dest="toimi", required=True)
     lisaa_cmd = komennot.add_parser("lisää", aliases=["lisaa"], help="lisää 1–10 omaa tekstiä")

@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/sep188/finnishumanizer/actions/workflows/tests.yml"><img src="https://github.com/sep188/finnishumanizer/actions/workflows/tests.yml/badge.svg" alt="Test status"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-7.0.0-1f6feb" alt="Version 7.0.0"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-7.1.0-1f6feb" alt="Version 7.1.0"></a>
   <a href="#requirements"><img src="https://img.shields.io/badge/python-3.10%2B-1f6feb" alt="Python 3.10 or newer"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1f6feb" alt="MIT license"></a>
 </p>
@@ -20,7 +20,7 @@
   <a href="#limitations">Limitations</a>
 </p>
 
-**finnishumanizer** is a Claude Code skill that rewrites AI-written Finnish so that its structure, rhythm and level of detail are close to human written texts. It does not patch sentences. It picks one storyline, collects precise facts about it and writes the text again.
+**finnishumanizer** is a skill for Claude Code and Codex that rewrites AI-written Finnish so that its structure, rhythm and level of detail are close to human written texts. It does not patch sentences. It picks one storyline, collects precise facts about it and writes the text again.
 
 - **One storyline, real facts.** New facts come only from sources the skill has checked, or from you.
 - **Nothing changes silently.** You get a list of what was added, where it came from and what was left out.
@@ -42,8 +42,14 @@ Test results and their limits are under [Benchmark](#blind-test-of-human-likenes
 
 ### Manual
 
+The same commands work on Linux, macOS and Windows (PowerShell).
+
 ```bash
-git clone https://github.com/sep188/finnishumanizer.git ~/.claude/skills/finnishumanizer
+# Claude Code
+git clone https://github.com/sep188/finnishumanizer.git "$HOME/.claude/skills/finnishumanizer"
+
+# Codex
+git clone https://github.com/sep188/finnishumanizer.git "$HOME/.agents/skills/finnishumanizer"
 ```
 
 ### Updating
@@ -51,12 +57,14 @@ git clone https://github.com/sep188/finnishumanizer.git ~/.claude/skills/finnish
 | Installed as | Command |
 |---|---|
 | Plugin | `claude plugin marketplace update finnishumanizer`, then `claude plugin update finnishumanizer@finnishumanizer` |
-| Manual | `git -C ~/.claude/skills/finnishumanizer pull` |
+| Manual, Claude Code | `git -C "$HOME/.claude/skills/finnishumanizer" pull` |
+| Manual, Codex | `git -C "$HOME/.agents/skills/finnishumanizer" pull` |
 
 ### Requirements
 
-- Python 3.10 or newer. No Python packages are needed.
-- Optional: [Voikko](https://voikko.puimula.org/) for inflection and vocabulary metrics. Everything else works without it.
+- Linux, macOS or Windows.
+- Python 3.10 or newer. No Python packages are needed. On Windows, install it from [python.org](https://www.python.org/downloads/) and use `py -3` in place of `python3` in the commands below.
+- Optional: [Voikko](https://voikko.puimula.org/) for inflection and vocabulary metrics. Everything else works without it, so you can skip it on Windows and macOS.
 
 ```bash
 sudo dnf install python3-libvoikko voikko-fi   # Fedora
@@ -69,7 +77,7 @@ sudo apt install python3-libvoikko voikko-fi   # Debian and Ubuntu
 /finnishumanizer <your text>
 ```
 
-The skill returns the new text, its storyline in one sentence, the added facts with their sources, the omissions and any points left open. When installed as a plugin, the command is `/finnishumanizer:finnishumanizer`.
+The skill returns the new text, its storyline in one sentence, the added facts with their sources, the omissions and any points left open. When installed as a plugin, the command is `/finnishumanizer:finnishumanizer`. In Codex, write `$finnishumanizer <your text>`.
 
 | You want to | Say |
 |---|---|
@@ -122,7 +130,7 @@ A worked example, with the storyline, the chain of facts and the omissions, is a
 - **Finnish writing conventions.** Dashes, quotation marks, decimals, sums of money, dates and headings follow the [official guidelines](references/kirjoitusasu.md).
 - **Invents nothing.** No made-up opinions, experiences, facts or sources, and no deliberate mistakes. If the text is about the writer's own life or opinion, the skill asks once for the details.
 - **Optional personal style.** Learns from 1–10 of your own texts and stores only statistics, never the text.
-- **Private analysis.** The scripts use only the Python standard library and never connect to the network. Only Claude Code itself sends the text to the model.
+- **Private analysis.** The scripts use only the Python standard library and never connect to the network. Only Claude Code or Codex itself sends the text to the model.
 
 
 ### Blind test of human-likeness
@@ -182,7 +190,7 @@ The general profile is built from texts archived before 1 January 2023. The text
 
 ## Command-line tools
 
-The scripts also work without Claude Code. Their output is in Finnish.
+The scripts also work on their own. Their output is in Finnish.
 
 ```bash
 python3 -I scripts/analyysi.py draft.md                       # full analysis

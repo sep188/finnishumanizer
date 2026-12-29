@@ -1,7 +1,7 @@
 {
   "name": "finnishumanizer",
   "description": "Rewrites AI-written Finnish as one storyline built from checked facts, on the sentence structure of real human texts. Lists every added and omitted fact.",
-  "version": "7.0.0",
+  "version": "7.1.0",
   "author": {
     "name": "sep188",
     "url": "https://github.com/sep188"

@@ -1,0 +1,16 @@
+Juoni
+
+Pohjois-Brabantin provinssi maksoi työmatka-autoilijoille sähköpyörällä ajetuista kilometreistä, ja puolen vuoden jälkeen osallistujat kulkivat valtaosan pitkistäkin työmatkoistaan sähköpyörällä.
+
+Lähde ja lisätyt faktat
+
+Joost de Kruijf, Dick Ettema, Carlijn B. M. Kamphuis ja Martin Dijst (2018). Evaluation of an incentive program to stimulate the shift from car commuting to e-cycling in the Netherlands. Journal of Transport & Health 10, s. 74–83. https://doi.org/10.1016/j.jth.2018.06.003
+
+- Kohdasta 2.1 ovat peräisin kokeilun paikka, nimi ja tavoite, hakukanavat, työpaikkaa ja aiempaa autoilua koskevat ehdot, kilometrikorvaus ja sen korotus ruuhka-aikaan, sovellusseuranta ja kyselyiden ajankohdat.
+- Kohdasta 3.1 ja taulukosta 4 ovat peräisin auton ja tavallisen pyörän osuuksien pieneneminen kuukaudessa sekä sähköpyörän suurempi osuus lyhyillä matkoilla. Ennen kokeilua yli 20 kilometrin ryhmän työmatkoista 72 prosenttia tehtiin autolla. Puolen vuoden kuluttua saman ryhmän työmatkoista 64 prosenttia tehtiin sähköpyörällä ja 30 prosenttia autolla. Luvut kuvaavat kokeiluun osallistuneiden ilmoittamia matkoja.
+
+Poisjätöt ja avoimet kohdat
+
+- Jyrkkä mäki, vastatuuli, poljinavustuksen toimintatapa sekä ruokaostosten ja lapsen kuljettaminen jäivät pois, kun teksti rajattiin tutkimuksessa seurattuihin työmatkoihin. Yleinen väite sähköpyöräilyn yleistymisestä korvattiin kokeilun tuloksilla.
+- Kaupunki-, tavara- ja taittopyörät, päiväkotireput ja junamatkat jäivät pois. Sama koskee hankintahintaa, painoa, varaston ja kellarin portaita, irrotettavaa akkua, pistorasiaa, pakkasta, liukkautta, pyörätien hoitoa, lukituspaikkaa, reitin sujuvuutta ja työmatkalla hoidettavia muita asioita. Näille alkuperäisen tekstin havainnoille ei haettu erillisiä lähteitä.
+- Kokeilusta poimittiin työpaikkaa ja aiempaa autoilua koskevat hakuehdot. Ikäraja ja työmatkan vähimmäispituus jäivät pois. Tulokset päättyvät puolen vuoden seurantaan, joten käytön jatkuminen korvauksen päätyttyä jää avoimeksi.

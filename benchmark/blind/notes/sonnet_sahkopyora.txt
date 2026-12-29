@@ -1,0 +1,42 @@
+JUONI
+Viisi Joensuussa työssä käyvää sai syyskuussa 2018 sähköpyörän kuukaudeksi, ja kokeilun jälkeen kolme heistä harkitsi vakavasti oman ostamista.
+
+LÄHDE
+Joensuun työmatkapyöräilyn loppuraportti 2018 (liikkumisen ohjauksen hanke), luku 4 ja liite 2:
+https://www.traficom.fi/sites/default/files/media/file/Joensuu_loppuraportti_2018.pdf
+
+LISÄTYT FAKTAT (kaikki yllä olevasta raportista)
+- Syyskuu 2018, Joensuu, viisi työssä käyvää, sähköavusteiset pyörät kuukaudeksi.
+- 117 jätti yhteystietonsa kokeilua varten.
+- Osallistujat: nuori linja-autonkuljettaja (ei pyöräillyt viime vuosina vapaa-ajalla), moottoriurheilua harrastava päivähoitaja, kirjanpitäjä (Ylämylly–keskusta, noin 14 km).
+- Päivähoitaja: tavoite 30 yhdensuuntaista työmatkaa, toteutui 61 matkaa vapaa-ajan matkat mukaan lukien.
+- Kirjanpitäjä: into hiipunut vuosikymmenten aikana; tavoite jäi saavuttamatta pääasiassa Ylämyllyntien noin 2 km:n työmaan takia.
+- Useimmat yllättyivät nopeudesta; kolmella matka-aika oli n. 30–40 % omaa arviota lyhyempi.
+- Kuljettajaa häiritsi 25 km/h rajoitin.
+- Pyörät helppoja käyttää, lataus noin viikon välein, osan mielestä painavia.
+- Lähteminen helppoa väsyneenäkin; terveysvaikutuksista kaksi näkemystä.
+- Toive: katetut säilytystilat ja lukitusmahdollisuus.
+- Yksi oli pelännyt "mummopyöräleimaa".
+- Kolme viidestä harkitsi ostoa, korkea hinta haasteena.
+- Päivähoitaja olisi jatkanut kokeilua puoli vuotta.
+
+POISJÄTÖT ALKUPERÄISESTÄ (yleisiä väitteitä, joita ei siirretty juoneen; näille ei haettu erikseen lähdettä)
+- "Kymmenen vuotta sitten" ikäihmisten apuväline (tilalla yksittäisen kokeilijan mummopyöräpelko).
+- Käyttäjien yleistyminen: töihin, kauppaan, päiväkodille.
+- Moottori tasoittaa mäet ja vastatuulet, ei hikisiä vaatteita.
+- Akkujen kehitys, mallivalikoima, hintahaitari, työsuhdepyörä, polttoaineiden hinnat, päästöt, tavarapyörä kakkosauton korvaajana.
+- Kevyempi mutta useammin ja pidempään liikkuminen (tilalla ryhmän kahtia jakautunut näkemys, joka ei vahvista alkuperäistä väitettä).
+- Nopeudet yhteisväylillä, varkaudet, akun toimintamatka pakkasessa (talvea ei kokeiltu).
+- Kaupunkien "näytön paikka", leveät pyörätiet, ympärivuotisuus (säilytystilatoive on mukana).
+- "Paluuta vanhaan ei välttämättä kaipaa."
+
+HUOMIOITA LÄHTEESTÄ
+- Raportin mukaan myönteisissä arvioissa voi olla hankkeen aiheuttamaa vinoumaa, ja otos on viisi ihmistä. Tätä ei sanota tekstissä.
+- Raportin leipätekstissä ja liitteessä kokeilijoiden C ja D kuvaukset näyttävät menneen ristiin, joten heitä ei esitellä.
+- Yksi kokeilija jäi odottamaan seuraavaa pyöräsukupolvea; jätetty pois.
+
+AVOIMET KOHDAT
+- Tulos koskee yhtä pientä kokeilua vuodelta 2018, ei sähköpyöräilyn nykytilaa Suomessa.
+- Otsikko vaihdettiin juonen mukaiseksi.
+
+Aja valmis teksti vielä erikseen watermarks-removerin läpi (https://github.com/guillaumemeyer/watermarks-remover), se poistaa näkymättömät merkit.

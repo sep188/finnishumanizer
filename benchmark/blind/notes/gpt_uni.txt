@@ -1,0 +1,16 @@
+Juoni
+
+Hans Van Dongenin työryhmä lyhensi koehenkilöiden yöunia kahdeksi viikoksi, ja heidän tarkkaavaisuutensa ja työmuistinsa heikkenivät kokeen edetessä, vaikka heidän kokemansa uneliaisuus lisääntyi alun jälkeen vain vähän.
+
+Lähteet ja lisätyt faktat
+
+• Hans P. A. Van Dongen, Greg Maislin, Janet M. Mullington ja David F. Dinges. Sleep 26(2), s. 117–126 (2003). DOI 10.1093/sleep/26.2.117. Julkaisun menetelmäluvusta ovat sairaalan laboratorio, terveiden aikuisten satunnaisjako, kahden viikon koe, neljän, kuuden ja kahdeksan tunnin vuoteessaoloajat, yhteinen heräämisaika, muun nukkumisen kielto ja kahden tunnin testiväli. Samasta luvusta ovat hitaiden reaktioiden ja oikeiden numero–kuvioparien laskeminen sekä osallistujien omat uneliaisuusarviot. https://www.med.upenn.edu/uep/assets/user-content/documents/VanDongen2003CumulativeCost.pdf
+• Saman julkaisun tulosluvusta, kuvasta 1 ja pohdinnasta ovat kahden lyhyimmän yön ryhmien heikentyneet tarkkaavaisuus- ja työmuistitulokset, kahdeksan tunnin ryhmän vertailutulos sekä uneliaisuusarvioiden nousu kokeen alussa ja vähäinen muutos sen jälkeen. Tutkimuksessa neljän ja kuuden tunnin ryhmien uneliaisuusarvioiden ero ei ollut tilastollisesti merkitsevä. Tiivistelmä on PubMedissä. https://pubmed.ncbi.nlm.nih.gov/12683469/
+• raw.txt antoi pääajatuksen. Unenpuutteen vaikutus keskittymiseen voi kasvaa, vaikka väsymykseen tottuu.
+
+Poisjätöt ja avoimet kohdat
+
+• Töihin ja kotiin sijoittuvat esimerkit keskittymisestä ja kärsivällisyydestä, pohjaan palanut päivällinen ja märät kengät jäivät pois, kun tekstin tapahtumapaikaksi tuli laboratorio.
+• Päivän aikana opitun käsittely, muistojen vahvistuminen, uuden asian sujuminen seuraavana aamuna ja uuden tiedon omaksuminen jäivät pois. Kokeen työmuistitehtävä käsitteli hetkellistä suoriutumista. Kehon palautumisesta, immuunijärjestelmästä, mielialan vaihtelusta, vastoinkäymisten kokemisesta ja yleisestä jaksamisesta esitetyt väitteet jäivät myös pois, kun teksti rajattiin tarkkaavaisuuteen, työmuistiin ja koettuun uneliaisuuteen.
+• Säännöllistä heräämisaikaa, kahvin aikaistamista, puhelimen latauspaikkaa ja kotityön siirtämistä koskevat neuvot sekä arvio työn nopeammasta sujumisesta aamulla jäivät pois. Yhteinen heräämisaika esiintyy koeasetelman yksityiskohtana. Alkuperäinen ei antanut näille neuvoille ja muille pois jätetyille väitteille lähteitä, eikä niitä tarkistettu erikseen.
+• Tulokset kuvaavat ryhmiä. Se, kuinka hyvin yksittäiset osallistujat tunnistivat oman suoriutumisensa heikkenemisen, jäi avoimeksi. Kokeessa osallistujat arvioivat omaa uneliaisuuttaan.

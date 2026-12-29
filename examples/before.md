@@ -1,0 +1,5 @@
+On syytä huomata, että Nokia on ollut merkittävässä roolissa Suomen teollisuuden historiassa. Fredrik Idestam perusti puuhiomon Tammerkosken rannalle vuonna 1865. Vuosikymmenten aikana yhtiö valmisti muun muassa paperia, kumisaappaita ja kaapeleita, mikä kuvastaa sen ainutlaatuista kykyä uudistua.
+
+Vuonna 1998 Nokiasta tuli maailman suurin matkapuhelinvalmistaja. Vuonna 2000 esitelty Nokia 3310 ei ollut pelkästään puhelin, vaan myös ilmiö, ja sitä myytiin 126 miljoonaa kappaletta. Älypuhelinten aikakaudella kilpailu kuitenkin kiristyi, ja yhtiö kohtasi merkittäviä haasteita. Puhelinliiketoiminnan myynti Microsoftille suoritettiin vuonna 2014, ja kauppahinta oli €5.44 miljardia.
+
+Vuonna 2016 Nokia osti ranskalais-amerikkalaisen Alcatel-Lucentin, mikä mahdollisti toiminnan laajentamisen verkkolaitteissa. Nykyään Espoossa pääkonttoriaan pitävä yhtiö tarjoaa operaattoreille kattavan ja monipuolisen valikoiman verkkolaitteita, ohjelmistoja ja palveluita. Haasteista huolimatta tulevaisuus näyttää valoisalta, ja Nokia jatkaa kehittymistään.

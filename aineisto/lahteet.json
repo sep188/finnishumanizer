@@ -1,0 +1,340 @@
+{
+ "tekstejä": 9371,
+ "sanoja": 4193454,
+ "puhdas_sha256": "8b137dd42749430afeb7ea889f8d7d3b6754ad8f3f3e728665cd720e8f95f02d",
+ "hylkäykset": {
+  "ehdokkaita": {
+   "kandi": 250,
+   "akateeminen": 1350,
+   "blogit": 4950,
+   "raportti": 1350,
+   "asiateksti": 4950,
+   "virallinen": 964,
+   "viesti": 1050,
+   "opiskelija": 1072,
+   "mielipide": 1650,
+   "lukio": 169
+  },
+  "hylätty": {
+   "kandi": {
+    "alle 120 sanaa": 23,
+    "vieraita tai rikkinäisiä sanoja": 11
+   },
+   "akateeminen": {
+    "alle 120 sanaa": 300,
+    "vieraita tai rikkinäisiä sanoja": 102,
+    "mainos (sanat)": 13,
+    "rikkinäinen teksti": 1,
+    "kaksoiskappale": 4
+   },
+   "blogit": {
+    "blogin tyyppi epäselvä": 992,
+    "alle 120 sanaa": 1704,
+    "vieraita tai rikkinäisiä sanoja": 159,
+    "mainos (sanat)": 27,
+    "rikkinäinen teksti": 1,
+    "alle 6 virkettä": 8,
+    "mainos tai myyntiteksti (FinCORE-luokitin)": 8,
+    "kaksoiskappale": 2
+   },
+   "asiateksti": {
+    "alle 120 sanaa": 2116,
+    "ei asiateksti (FinCORE-luokitin)": 326,
+    "mainos tai myyntiteksti (FinCORE-luokitin)": 311,
+    "mainos (sanat)": 90,
+    "vieraita tai rikkinäisiä sanoja": 123,
+    "konekäännös (FinCORE-luokitin)": 19,
+    "kaksoiskappale": 16,
+    "alle 6 virkettä": 1
+   },
+   "raportti": {
+    "alle 120 sanaa": 337,
+    "mainos tai myyntiteksti (FinCORE-luokitin)": 33,
+    "vieraita tai rikkinäisiä sanoja": 36,
+    "mainos (sanat)": 12,
+    "rikkinäinen teksti": 1,
+    "kaksoiskappale": 16,
+    "virkejako rikki": 1,
+    "alle 6 virkettä": 1
+   },
+   "viesti": {
+    "alle 120 sanaa": 575,
+    "vieraita tai rikkinäisiä sanoja": 21,
+    "alle 6 virkettä": 7,
+    "mainos (sanat)": 15,
+    "rikkinäinen teksti": 2
+   },
+   "mielipide": {
+    "alle 120 sanaa": 373,
+    "mainos (sanat)": 7,
+    "vieraita tai rikkinäisiä sanoja": 4,
+    "kaksoiskappale": 2
+   },
+   "lukio": {
+    "alle 120 sanaa": 96,
+    "vieraita tai rikkinäisiä sanoja": 4,
+    "mainos tai myyntiteksti (FinCORE-luokitin)": 1
+   },
+   "virallinen": {
+    "alle 120 sanaa": 415,
+    "vieraita tai rikkinäisiä sanoja": 13,
+    "rikkinäinen teksti": 1,
+    "mainos tai myyntiteksti (FinCORE-luokitin)": 2,
+    "kaksoiskappale": 5,
+    "mainos (sanat)": 3
+   },
+   "opiskelija": {
+    "mainos (sanat)": 11,
+    "alle 120 sanaa": 18,
+    "vieraita tai rikkinäisiä sanoja": 13,
+    "mainos tai myyntiteksti (FinCORE-luokitin)": 1,
+    "konekäännös (FinCORE-luokitin)": 1
+   }
+  }
+ },
+ "lajit": {
+  "akateeminen": {
+   "opetus": 753,
+   "testi": 177,
+   "verkkotunnuksia": 13,
+   "alku": "2013-05-18",
+   "loppu": "2022-12-07",
+   "lähteet": {
+    "fineweb-2": 930
+   },
+   "ryhmät": {
+    "akateeminen": 930
+   },
+   "suurimmat verkkotunnukset": {
+    "agricolaverkko.fi": 341,
+    "journal.fi": 114,
+    "kielikello.fi": 112,
+    "elore.fi": 96,
+    "ennenjanyt.net": 88,
+    "tieteessatapahtuu.fi": 84
+   }
+  },
+  "asiateksti": {
+   "opetus": 1547,
+   "testi": 401,
+   "verkkotunnuksia": 1295,
+   "alku": "2013-05-18",
+   "loppu": "2022-12-10",
+   "lähteet": {
+    "fineweb-2": 1948
+   },
+   "ryhmät": {
+    "asiateksti": 1948
+   },
+   "suurimmat verkkotunnukset": {
+    "forssanlehti.fi": 10,
+    "moottori.fi": 9,
+    "paivanlehti.fi": 9,
+    "mobiili.fi": 9,
+    "sttinfo.fi": 9,
+    "kuntarekry.fi": 9
+   }
+  },
+  "blogi": {
+   "opetus": 551,
+   "testi": 138,
+   "verkkotunnuksia": 523,
+   "alku": "2013-05-19",
+   "loppu": "2022-12-10",
+   "lähteet": {
+    "fineweb-2": 689
+   },
+   "ryhmät": {
+    "blogi": 689
+   },
+   "suurimmat verkkotunnukset": {
+    "blogit.iltalehti.fi": 7,
+    "professorinajatuksia.blogspot.com": 6,
+    "pirkanblogit.fi": 5,
+    "blogit.kansanuutiset.fi": 5,
+    "fundamentti.blogspot.com": 5,
+    "marjatankirjat.blogspot.com": 5
+   }
+  },
+  "henkilökohtainen": {
+   "opetus": 1127,
+   "testi": 233,
+   "verkkotunnuksia": 1139,
+   "alku": "2013-05-21",
+   "loppu": "2022-12-09",
+   "lähteet": {
+    "fineweb-2": 1360
+   },
+   "ryhmät": {
+    "henkilökohtainen": 1360
+   },
+   "suurimmat verkkotunnukset": {
+    "sentenced-to-live.blogspot.com": 7,
+    "lily.fi": 7,
+    "kelanvihollinen.blogspot.com": 7,
+    "wpdev.rantapallo.fi": 5,
+    "hirnakka.blogspot.com": 5,
+    "blogit.meillakotona.fi": 4
+   }
+  },
+  "lukioessee": {
+   "opetus": 856,
+   "testi": 240,
+   "verkkotunnuksia": 5,
+   "alku": "2019-06-27",
+   "loppu": "2022-12-10",
+   "lähteet": {
+    "fineweb-2": 1096
+   },
+   "ryhmät": {
+    "opiskelija": 1028,
+    "lukio": 68
+   },
+   "suurimmat verkkotunnukset": {
+    "esseepankki.proakatemia.fi": 977,
+    "y-akatemia.fi": 51,
+    "otaniemenlukionverkkolehti.fi": 47,
+    "inspos.fi": 20,
+    "laitilanlukionlehti.blogspot.com": 1
+   }
+  },
+  "mielipide": {
+   "opetus": 1143,
+   "testi": 121,
+   "verkkotunnuksia": 89,
+   "alku": "2015-01-30",
+   "loppu": "2022-12-10",
+   "lähteet": {
+    "fineweb-2": 1264
+   },
+   "ryhmät": {
+    "mielipide": 1264
+   },
+   "suurimmat verkkotunnukset": {
+    "ilkkapohjalainen.fi": 181,
+    "ts.fi": 170,
+    "ksml.fi": 164,
+    "aamulehti.fi": 97,
+    "satakunnankansa.fi": 92,
+    "savonsanomat.fi": 54
+   }
+  },
+  "raportti": {
+   "opetus": 726,
+   "testi": 187,
+   "verkkotunnuksia": 475,
+   "alku": "2013-05-18",
+   "loppu": "2022-12-10",
+   "lähteet": {
+    "fineweb-2": 913
+   },
+   "ryhmät": {
+    "raportti": 913
+   },
+   "suurimmat verkkotunnukset": {
+    "bofit.fi": 49,
+    "issuu.com": 21,
+    "stat.fi": 16,
+    "matwww.ee.tut.fi": 15,
+    "proagria.fi": 13,
+    "osakeliitto.fi": 12
+   }
+  },
+  "viesti": {
+   "opetus": 205,
+   "testi": 225,
+   "verkkotunnuksia": 24,
+   "alku": "2013-05-18",
+   "loppu": "2022-12-10",
+   "lähteet": {
+    "fineweb-2": 430
+   },
+   "ryhmät": {
+    "viesti": 430
+   },
+   "suurimmat verkkotunnukset": {
+    "keskustelu.suomi24.fi": 130,
+    "keskustelu.jatkoaika.com": 73,
+    "vauva.fi": 38,
+    "keskustelu.afterdawn.com": 29,
+    "keskustelu.anna.fi": 21,
+    "keskustelu.kaksplus.fi": 18
+   }
+  },
+  "virallinen": {
+   "opetus": 447,
+   "testi": 78,
+   "verkkotunnuksia": 58,
+   "alku": "2013-05-19",
+   "loppu": "2022-12-09",
+   "lähteet": {
+    "fineweb-2": 525
+   },
+   "ryhmät": {
+    "virallinen": 525
+   },
+   "suurimmat verkkotunnukset": {
+    "eduskunta.fi": 63,
+    "kkv.fi": 43,
+    "stm.fi": 43,
+    "valtioneuvosto.fi": 42,
+    "vero.fi": 29,
+    "kela.fi": 28
+   }
+  },
+  "yleinen": {
+   "opetus": 1730,
+   "testi": 0,
+   "verkkotunnuksia": 683,
+   "alku": "2007-12-18",
+   "loppu": "2022-12-23",
+   "lähteet": {
+    "trepo": 66,
+    "aalto": 30,
+    "lut": 77,
+    "fineweb-2": 1557
+   },
+   "ryhmät": {
+    "kandi": 173,
+    "raportti": 173,
+    "virallinen": 173,
+    "viesti": 173,
+    "opiskelija": 158,
+    "lukio": 15,
+    "mielipide": 173,
+    "asiateksti": 173,
+    "akateeminen": 173,
+    "henkilökohtainen": 173,
+    "blogi": 173
+   },
+   "suurimmat verkkotunnukset": {
+    "esseepankki.proakatemia.fi": 142,
+    "lut": 77,
+    "trepo": 66,
+    "agricolaverkko.fi": 65,
+    "aalto": 30,
+    "vauva.fi": 30
+   }
+  },
+  "yliopistoessee": {
+   "opetus": 173,
+   "testi": 43,
+   "verkkotunnuksia": 3,
+   "alku": "2007-12-18",
+   "loppu": "2022-12-25",
+   "lähteet": {
+    "aalto": 37,
+    "lut": 95,
+    "trepo": 84
+   },
+   "ryhmät": {
+    "kandi": 216
+   },
+   "suurimmat verkkotunnukset": {
+    "lut": 95,
+    "trepo": 84,
+    "aalto": 37
+   }
+  }
+ }
+}

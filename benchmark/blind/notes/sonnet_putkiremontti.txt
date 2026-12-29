@@ -1,0 +1,13 @@
+Juoni: Taloyhtiön hallitus kertoo asukkaille, että putkiremontti alkaa, mitä se tekee heidän huoneistossaan ja mitä heidän pitää tehdä ennen töitä.
+
+Lähteet: vain alkuperäinen teksti (raw.txt). Ulkoisia lähteitä ei käytetty.
+
+Lisätyt faktat: ei uusia tosiasioita. Kaksi täsmennystä, jotka on päätelty alkuperäisestä:
+- aikataulusta "näkee, milloin työt tehdään teidän huoneistossanne" (alkuperäisessä "huoneistokohtainen aikataulu")
+- väliaikaiset tilat ovat käytössä "sillä aikaa", eli veden ja viemärien käyttökatkon ajan
+
+Poisjätöt: ei sisällöllisiä poisjättöjä. Väitteitä, joilta puuttuisi lähde, ei ole.
+
+Avoimet kohdat: päivämäärät, kesto, käyttökatkon pituus, tilojen sijainti, urakoitsija, asukasinfon aika ja paikka, yhteystiedot, taloyhtiön nimi ja päiväys ovat hakasulkeissa ja täytettävä. Tiedote jäi siltä osin yleisluontoiseksi.
+
+Aja valmis teksti vielä erikseen watermarks-removerin (https://github.com/guillaumemeyer/watermarks-remover) läpi, se poistaa näkymättömät merkit.

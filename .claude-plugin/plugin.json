@@ -1,0 +1,14 @@
+{
+  "name": "finnishumanizer",
+  "description": "Rewrites AI-written Finnish as one storyline built from checked facts, on the sentence structure of real human texts. Lists every added and omitted fact.",
+  "version": "7.0.0",
+  "author": {
+    "name": "sep188",
+    "url": "https://github.com/sep188"
+  },
+  "homepage": "https://github.com/sep188/finnishumanizer",
+  "repository": "https://github.com/sep188/finnishumanizer",
+  "license": "MIT",
+  "keywords": ["finnish", "suomi", "humanizer", "writing", "editing"],
+  "skills": ["./"]
+}

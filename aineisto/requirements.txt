@@ -1,0 +1,5 @@
+datasketch
+duckdb
+fsspec[http]
+pyarrow
+scikit-learn>=1.8

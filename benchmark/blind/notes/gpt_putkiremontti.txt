@@ -1,0 +1,15 @@
+Juoni
+
+Taloyhtiö kertoo, miten putkiremontti etenee asunto kerrallaan, mitä asukkaiden pitää tehdä ennen omaa remonttivuoroaan ja mitä sen aikana tapahtuu.
+
+Lähde ja lisäykset
+
+Ainoana lähteenä oli käyttäjän toimittama raw.txt. Uusia faktoja ei lisätty. Hankekohtaiset tiedot perustuvat luonnokseen.
+
+Poisjätöt
+
+Alkutervehdys ”Hyvät asukkaat,”, loppukiitos ja lopputervehdys ”Ystävällisin terveisin” poistettiin. Tiedotteen lähettäjä ja asukkaiden toimintaohjeet säilyivät.
+
+Avoimet kohdat
+
+Aloituspäivä, arvioitu valmistumisaika, tiedotuskanava, yhteystiedot ja taloyhtiön nimi ovat täytettäviä kohtia. Huoneistokohtaiset aikataulut, mahdolliset tilapäiset peseytymis- ja WC-tilat, vesikatkojen ajankohdat ja kestot sekä avainten luovutus ja asuntoon pääsy tarkentuvat erillisissä ohjeissa ja tiedotteissa.

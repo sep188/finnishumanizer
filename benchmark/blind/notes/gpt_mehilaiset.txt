@@ -1,0 +1,20 @@
+Juoni
+
+Brett Blaauw ja Rufus Isaacs kylvivät luonnonkukkia Michiganin pensasmustikkapeltojen laidoille, ja kolmantena kasvukautena kukkakaistojen vieressä havaittiin enemmän luonnonvaraisia mehiläisiä ja arvioitu marjasato pellon laidalla oli suurempi kuin vertailupelloilla.
+
+Lähteet ja lisätyt faktat
+
+Brett R. Blaauw ja Rufus Isaacs (2014), ”Flower plantings increase wild bee abundance and the pollination services provided to a pollination-dependent crop”, Journal of Applied Ecology. https://doi.org/10.1111/1365-2664.12257
+
+- Koe alkoi Lounais-Michiganissa toukokuussa 2009. Kukkakaistoille kylvettiin 15 seudulla luonnostaan kasvavaa monivuotista lajia, joiden kukinta kattoi kasvukauden. Vertailupelloilla oli sama pensasmustikkalajike ja säännöllisesti leikattu heinälaita.
+- Tutkijat kirjasivat kukkakäynnit mustikan kukinnan huipulla. Kukissa kävi viljelijöiden tarhamehiläisiä ja luonnonvaraisia kimalaisia.
+- Tutkijat jättivät samassa pensaassa yhden tertun avoimeksi ja suojasivat toisen verkkopussilla ennen kukintaa. Avoin terttu pussitettiin kukinnan jälkeen. Ennen sadonkorjuuta tertut poimittiin, marjat punnittiin ja kunkin tertun suurimmasta marjasta laskettiin kypsät siemenet.
+- Kolmantena kasvukautena kukkakaistojen vieressä havaittiin lähes kaksinkertainen määrä luonnonvaraisia mehiläisiä vertailupeltoihin nähden. Avoimien ja suojattujen terttujen kypsien siementen määrässä oli suurempi ero kukkakaistojen vieressä. Arvioitu marjasato oli suurempi kukkakaistan puoleisella pellon laidalla.
+
+Alkuperäinen raw.txt on lähde kuvaukselle siitä, miten siitepöly kulkeutuu mehiläisen karvoissa kukasta toiseen.
+
+Poisjätöt ja avoimet kohdat
+
+- Omenapuut, muut marjapensaat, luonnonkasvien siemenet ja marjat lintujen ja muiden eläinten ravintona sekä taimien kasvu jäivät pois, kun teksti rajattiin pensasmustikkakokeeseen.
+- Tarhamehiläisen hunajantuotanto, yksin elävät lajit, lajien erot kukkavalinnoissa ja kimalaisten liikkuminen viileässä jäivät pois. Tarhamehiläisten ja luonnonvaraisten mehiläisten rinnakkainen työ näkyy kukkakäynneissä. Koe ei erotellut niiden osuuksia siemenlisästä.
+- Niittyjen väheneminen, maiseman yksipuolistuminen, ravinnon niukkuus vähäkukkaisina aikoina sekä pesäpaikkojen tarve jäivät pois. Pihaohjeet nurmikon leikkaamatta jättämisestä, eri aikoina kukkivista kasveista ja paljaasta hiekkalaikusta sekä kehotus seurata kukkivaa pensasta vaihtuivat kokeen kuvaukseen.

@@ -1,0 +1,111 @@
+{
+ "date": "29 December 2026",
+ "models": {
+  "raw": "claude-sonnet-5-6",
+  "rewrite": "claude-opus-5-6"
+ },
+ "texts": [
+  {
+   "topic": "Marimekko",
+   "file": "marimekko",
+   "raw": 100,
+   "edited": 19.8,
+   "human": 100,
+   "wikipedia_revision": 19824510,
+   "hand_corrected": false,
+   "sources": [
+    "https://rkosken.kapsi.fi/marimekko.html",
+    "https://yle.fi/a/20-88186",
+    "https://www.utupub.fi/bitstream/10024/151178/1/Seppanen_Oona_opinnayte.pdf"
+   ],
+   "left_out": "Maija Isola and Unikko, Vuokko Nurmesniemi, Jacqueline Kennedy, the 1979 crisis, Kirsti Paakkanen, the listed company"
+  },
+  {
+   "topic": "Phones in schools",
+   "file": "phones",
+   "raw": 39.2,
+   "edited": 0,
+   "human": null,
+   "wikipedia_revision": null,
+   "hand_corrected": false,
+   "sources": [
+    "https://yle.fi/a/74-20225420",
+    "https://yle.fi/a/74-20160116"
+   ],
+   "left_out": "divided opinions, filming and bullying, looking things up, learning responsible use, same rules for all, adults as examples"
+  },
+  {
+   "topic": "Remote work",
+   "file": "remote-work",
+   "raw": 0,
+   "edited": 0,
+   "human": 100,
+   "wikipedia_revision": 20060803,
+   "hand_corrected": false,
+   "sources": [
+    "https://cep.lse.ac.uk/pubs/download/dp1194.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208135/",
+    "https://en.wikipedia.org/wiki/Trip.com_Group"
+   ],
+   "left_out": "everyday examples, the coffee machine and new employees, blurred free time, neck and back pain, advice on breaks"
+  },
+  {
+   "topic": "Sauna",
+   "file": "sauna",
+   "raw": 79.5,
+   "edited": 73.91,
+   "human": 0,
+   "wikipedia_revision": 19991241,
+   "hand_corrected": false,
+   "sources": [
+    "https://research-information.bris.ac.uk/ws/files/135848210/Final_Manuscript.pdf"
+   ],
+   "left_out": "**safety advice** (alcohol, fever, heart disease, drinking water), relaxation, stress, sleep"
+  },
+  {
+   "topic": "Turku trams",
+   "file": "turku-trams",
+   "raw": 100,
+   "edited": 94.4,
+   "human": 57.8,
+   "wikipedia_revision": 19929582,
+   "hand_corrected": false,
+   "sources": [
+    "https://fi.wikipedia.org/wiki/Turun_raitiotiet",
+    "https://www.turku.fi/en/current-news/turku-gets-tramway-trams-will-run-turku-2033",
+    "https://yle.fi/a/74-20226765"
+   ],
+   "left_out": "the horse tram, the 1908 opening, wartime ridership, the general reasons for closing, both sides of the later debate"
+  },
+  {
+   "topic": "Fazer (hand-corrected)",
+   "file": "fazer",
+   "raw": 100,
+   "edited": 26.6,
+   "human": 81,
+   "wikipedia_revision": 19562360,
+   "hand_corrected": true,
+   "sources": [
+    "https://fi.wikipedia.org/wiki/Fazer"
+   ],
+   "left_out": "the emphasis on quality and packaging, the closing assessment"
+  }
+ ],
+ "pangram": {
+  "version": "4.2",
+  "runs": [
+   {
+    "file": "remote-work",
+    "words": 193,
+    "raw": 100,
+    "edited": 0
+   },
+   {
+    "file": "fazer",
+    "words": 162,
+    "raw": 100,
+    "edited": 0
+   }
+  ]
+ }
+}

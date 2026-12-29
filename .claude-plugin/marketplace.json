@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "finnishumanizer",
+  "owner": {
+    "name": "sep188",
+    "url": "https://github.com/sep188"
+  },
+  "description": "Install finnishumanizer as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "finnishumanizer",
+      "source": "./",
+      "description": "Rewrites AI-written Finnish as one storyline built from checked facts, on the sentence structure of real human texts. Lists every added and omitted fact.",
+      "license": "MIT",
+      "keywords": ["finnish", "suomi", "humanizer", "writing", "editing"]
+    }
+  ]
+}

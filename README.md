@@ -1,5 +1,7 @@
 # finnishumanizer
 
+**finnishumanizer** is a skill for Claude Code and Codex that rewrites AI-written Finnish so that its structure, rhythm and level of detail are close to human written texts, to make it harder for ai detectors to flag. It does not patch sentences. It picks one storyline, collects precise facts about it and writes the text again.
+
 <p align="center">
   <img src="assets/example.png" alt="A Finnish text about remote work before and after rewriting. A small Pangram gauge reads AI written before and Human written after." width="100%">
 </p>
@@ -20,7 +22,6 @@
   <a href="#limitations">Limitations</a>
 </p>
 
-**finnishumanizer** is a skill for Claude Code and Codex that rewrites AI-written Finnish so that its structure, rhythm and level of detail are close to human written texts, to make it harder for ai detectors to flag. It does not patch sentences. It picks one storyline, collects precise facts about it and writes the text again.
 
 - **One storyline, real facts.** New facts come only from sources the skill has checked, or from you.
 - **Nothing changes silently.** You get a list of what was added, where it came from and what was left out.
